@@ -14,11 +14,11 @@ require (
 	go.opentelemetry.io/otel v1.47.0
 	go.opentelemetry.io/otel/sdk v1.47.0
 	go.opentelemetry.io/otel/trace v1.47.0
-	golang.org/x/sys v0.49.0
+	golang.org/x/sys v0.50.0
 	google.golang.org/grpc v1.85.0
 	google.golang.org/protobuf v1.36.12
-	k8s.io/component-base v0.0.0-20261103211149-06422decc836
-	k8s.io/cri-api v0.0.0-20261104210322-6438f4c7fbe3
+	k8s.io/component-base v0.0.0
+	k8s.io/cri-api v0.0.0
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
 )
@@ -38,7 +38,9 @@ require (
 )
 
 replace (
-	k8s.io/api => k8s.io/api v0.0.0-20261110004848-54115355ef80
-	k8s.io/apimachinery => k8s.io/apimachinery v0.0.0-20261111054554-99ecaa0b26e4
-	k8s.io/client-go => k8s.io/client-go v0.0.0-20261109205458-5297d7d6d360
+	k8s.io/api => ../api
+	k8s.io/apimachinery => ../apimachinery
+	k8s.io/client-go => ../client-go
+	k8s.io/component-base => ../component-base
+	k8s.io/cri-api => ../cri-api
 )
