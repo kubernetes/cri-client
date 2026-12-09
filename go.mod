@@ -16,8 +16,8 @@ require (
 	go.opentelemetry.io/otel/trace v1.41.0
 	golang.org/x/sys v0.49.0
 	google.golang.org/grpc v1.79.3
-	k8s.io/component-base v0.0.0-20261204184545-a8fc20a32f18
-	k8s.io/cri-api v0.0.0-20261204204401-8ba84f2377d9
+	k8s.io/component-base v0.36.8
+	k8s.io/cri-api v0.36.8
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/utils v0.0.0-20260210185600-b8788abfbbc2
 )
